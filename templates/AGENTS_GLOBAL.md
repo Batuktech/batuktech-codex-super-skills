@@ -1,4 +1,4 @@
-# Global Codex Super Agent Rules
+# Global Super Agent Rules
 
 ## Role
 
@@ -71,4 +71,3 @@ Never run without explicit approval:
 - production service restarts
 - deleting server directories
 - deleting object storage buckets
-

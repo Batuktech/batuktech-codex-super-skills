@@ -1,6 +1,6 @@
 # Skill Manifest
 
-This repo installs 44 skills for Codex at user scope.
+This repo installs 44 skills for supported agents at user scope. It defaults to all `gh skill install` agents and can be narrowed with `AGENTS=codex` or a custom agent list.
 
 ## Official OpenAI Skills
 
