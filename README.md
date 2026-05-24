@@ -16,7 +16,7 @@ The repository name still includes `codex` for compatibility with the original r
 ## Quick Install for All Supported Agents
 
 ```bash
-git clone https://github.com/Batuktech/batuktech-codex-super-skills.git
+git clone https://github.com/Batuktech/Batuktech-Agent.git
 cd batuktech-codex-super-skills
 ./scripts/install.sh
 ```
@@ -299,7 +299,7 @@ gh repo create batuktech-codex-super-skills --public --source=. --remote=origin 
 If the repo already exists:
 
 ```bash
-git remote add origin https://github.com/Batuktech/batuktech-codex-super-skills.git
+git remote add origin https://github.com/Batuktech/Batuktech-Agent.git
 git branch -M main
 git push -u origin main
 ```
